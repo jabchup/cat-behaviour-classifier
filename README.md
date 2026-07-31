@@ -1,4 +1,4 @@
-# Final Demo — Cat Behaviour Classification (IRP5)
+# Final Demo — Cat Behaviour Classification
 
 ## Description
 ESP32-based cat behaviour classifier using Edge Impulse ML and LoRaWAN (TTN) for remote monitoring. Classifies cat states (Happy, Distress, Sick) via MPU6050 accelerometer data and transmits results over LoRa.
