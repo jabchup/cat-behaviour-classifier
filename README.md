@@ -10,9 +10,6 @@ This is the poster which illustrates closed-loop-feedback from Edge Layer (ESP32
 
 <img src="docs/images/cat_classifier_project_poster.png" width="500" alt="Ecosystem">
 
-## Built By
-- [jabchup](https://github.com/jabchup)
-
 ## Hardware
 - ESP32
 - MPU6050 (Accelerometer)
