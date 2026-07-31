@@ -3,6 +3,13 @@
 ## Description
 ESP32-based cat behaviour classifier using Edge Impulse ML and LoRaWAN (TTN) for remote monitoring. Classifies cat states (Happy, Distress, Sick) via MPU6050 accelerometer data and transmits results over LoRa.
 
+## Screenshot
+
+### Cat Behaviour Classification Poster - Ecosystem
+This is the poster which illustrates closed-loop-feedback from Edge Layer (ESP32 Grove) -> Network Backend Layer (The Things Network) -> Middleware Layer (Node-RED)
+
+![Ecosystem](docs/images/cat_classifier_project_poster.png)
+
 ## Built By
 - [jabchup](https://github.com/jabchup)
 
