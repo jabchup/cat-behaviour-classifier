@@ -8,7 +8,7 @@ ESP32-based cat behaviour classifier using Edge Impulse ML and LoRaWAN (TTN) for
 ### Cat Behaviour Classification Poster - Ecosystem
 This is the poster which illustrates closed-loop-feedback from Edge Layer (ESP32 Grove) -> Network Backend Layer (The Things Network) -> Middleware Layer (Node-RED)
 
-![Ecosystem](docs/images/cat_classifier_project_poster.png)
+<img src="docs/images/cat_classifier_project_poster.png" width="500" alt="Ecosystem">
 
 ## Built By
 - [jabchup](https://github.com/jabchup)
