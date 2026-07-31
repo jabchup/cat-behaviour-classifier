@@ -10,6 +10,20 @@ This is the poster which illustrates closed-loop-feedback from Edge Layer (ESP32
 
 <img src="docs/images/cat_classifier_project_poster.png" width="500" alt="Ecosystem">
 
+### Node-RED Middleware — Workflow Overview
+
+<img src="docs/images/node_red.png" width="500" alt="Node-RED Workflow">
+
+The Node-RED flow acts as the middleware layer between TTN and the end-user:
+
+1. **MQTT Uplink** — Subscribes to the TTN MQTT topic (`v3/irp5-muas@ttn/devices/grove-e5-muas/up`) to receive encoded sensor data from the ESP32.
+2. **Payload Parsing** — `GetTempHumi` extracts classifier values from the uplink payload.
+3. **Dashboard Visualisation** — Parsed values are routed to dashboard nodes for real-time monitoring.
+4. **Debug Output** — `msg.payload` node logs the raw decoded payload for troubleshooting.
+5. **LED Control (Downlink)** — `LEDLogic` determines the appropriate LED command based on the classified behaviour, `convertToBase64` encodes it, and publishes a downlink to TTN (`v3/irp5-muas@ttn/devices/grove-e5-muas/down/replace`) to trigger the ESP32's LEDs remotely.
+6. **Email Alert** — A `block` node rate-limits alerts, `trigger` gates repeated notifications, and `PERSONAL EMAIL` sends an email when a distress or sick state is detected.
+7. **Buffer** — A buffer node handles message queuing to prevent downstream overload.
+
 ## Hardware
 - ESP32
 - MPU6050 (Accelerometer)
