@@ -47,3 +47,12 @@ final_Demo/
    ```
 3. Install the required libraries in Arduino IDE
 4. Select your ESP32 board and upload
+
+## Contact & Support
+
+For questions or issues, please open an issue on GitHub or contact the repository maintainer.
+
+## License
+
+MIT License - See LICENSE file for details
+
